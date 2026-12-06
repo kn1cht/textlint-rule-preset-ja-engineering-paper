@@ -49,5 +49,15 @@
   },
   "engines": {
     "node": ">=22.12.0"
+  },
+  "overrides": {
+    "textlint-scripts": {
+      "glob": "^14.0.6",
+      "minimatch@>=7": "^11.0.10",
+      "mocha": {
+        "diff": "^8.0.3",
+        "serialize-javascript": "^7.1.3"
+      }
+    }
   }
 }
