@@ -1,4 +1,4 @@
-name: Publish to npm
+name: Stage npm release
 
 on:
   push:
@@ -43,7 +43,7 @@ jobs:
           path: ${{ runner.temp }}/npm-package.tgz
           if-no-files-found: error
 
-  publish:
+  stage:
     needs: package
     runs-on: ubuntu-latest
     permissions:
@@ -59,4 +59,5 @@ jobs:
         with:
           name: npm-package
           path: ${{ runner.temp }}
-      - run: npm publish --access public --ignore-scripts "$RUNNER_TEMP/npm-package.tgz"
+      - name: Stage the tarball on npm
+        run: npm stage publish --access public --ignore-scripts "$RUNNER_TEMP/npm-package.tgz"
