@@ -1,7 +1,7 @@
 {
   "name": "textlint-rule-preset-ja-engineering-paper",
   "description": "textlint rule preset for Japanese academic papers of enginering",
-  "version": "1.0.4",
+  "version": "2.0.0",
   "keywords": [
     "textlint",
     "textlintrule",
@@ -15,7 +15,7 @@
   "scripts": {
     "test": "textlint-scripts test",
     "build": "textlint-scripts build",
-    "prepublish": "npm run --if-present build"
+    "prepare": "npm run build"
   },
   "repository": {
     "type": "git",
@@ -32,19 +32,22 @@
     "test": "test"
   },
   "devDependencies": {
-    "textlint-scripts": "^15.5.2"
+    "textlint-scripts": "^16.1.4"
   },
   "dependencies": {
     "@textlint-ja/textlint-rule-no-synonyms": "^1.3.0",
-    "@textlint/module-interop": "^15.5.2",
-    "match-index": "^1.0.3",
+    "@textlint/module-interop": "^16.1.4",
+    "match-index": "^1.0.4",
     "regx": "^1.0.4",
-    "sudachi-synonyms-dictionary": "^17.0.0",
-    "textlint-rule-helper": "^2.5.0",
+    "sudachi-synonyms-dictionary": "^20.0.1",
+    "textlint-rule-helper": "^2.6.0",
     "textlint-rule-ja-hiragana-fukushi": "^1.3.0",
     "textlint-rule-ja-hiragana-hojodoushi": "^1.1.0",
     "textlint-rule-ja-hiragana-keishikimeishi": "^1.1.0",
-    "textlint-rule-prh": "^6.1.0",
+    "textlint-rule-prh": "^6.1.1",
     "textlint-rule-use-si-units": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
